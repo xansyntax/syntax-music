@@ -43,7 +43,7 @@ Pre-built APK packages are available directly from the **[GitHub Releases](https
 2. Open the downloaded file on your Android device and allow installation from unknown sources if prompted.
 3. *(Optional)* Install via ADB:
    ```bash
-   adb install -r Syntax-Music-v1.5.0-release.apk
+   adb install -r Syntax-Music-v2.1.0-release.apk
    
 ## License
 
